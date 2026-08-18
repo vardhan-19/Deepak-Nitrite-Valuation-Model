@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+~$*.xlsm
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.vrb
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local notes, study material, working logs & raw PDF filings (excluded from Git)
+DEEPAK_SUMMARY_RESUME.md
+*RESUME*.md
+*INTERVIEW*.md
+submission_final/
+docs/
+theory_and_prep/
+data/audit_logs/
+data/raw_filings/
+tableau/Tableau_Dashboard_Build_Guide.md
+scratch/

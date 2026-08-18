@@ -1,0 +1,6 @@
+method,low_inr,base_inr,high_inr,cmp_inr,category
+DCF — Gordon Growth (12x7 Sensitivity),156,404,1276,1662,Intrinsic DCF
+DCF — Exit Multiple (12x–18x FY31E EBITDA),1078,1409,1741,1662,Intrinsic DCF
+Trading Comps — EV / EBITDA (19.7x–24.4x),1315,1410,1662,1662,Peer Comps
+Trading Comps — P / E (30.9x–43.4x),1247,1662,1751,1662,Peer Comps
+52-Week NSE Trading Band,1280,1662,1904,1662,Market Reference

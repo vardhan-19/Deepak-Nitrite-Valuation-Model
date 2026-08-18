@@ -1,0 +1,6 @@
+profile,period_label,ebitda_margin_pct,roce_pct,net_debt_to_ebitda,interest_coverage,ev_to_ebitda,leverage_safety_rank,credit_risk_tier
+Vinati Organics,FY26 Actual,29.37,17.18,0.0,Debt-Free,20.96,1,HEALTHY
+Deepak Nitrite,FY26 Actual,12.51,10.19,1.48,15.55x,24.45,2,HEALTHY
+Deepak Nitrite (Base Peak),FY29E,15.5,7.16,3.59,2.37x,,3,WATCH
+Aarti Industries,FY26 Actual,14.08,6.35,4.08,2.04x,19.65,4,HIGH RISK
+Deepak Nitrite (Bear Stress),FY30E,11.5,2.43,7.5,0.52x,,5,HIGH RISK

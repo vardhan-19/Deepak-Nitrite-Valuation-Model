@@ -1,0 +1,77 @@
+================================================================================
+  AARTI INDUSTRIES — PEER DATA SUMMARY
+  Data Type: CONSOLIDATED
+  Source: Screener.in/company/AARTIIND/consolidated/
+  Date Accessed: 2026-08-10
+================================================================================
+
+─────────────────────────────────────────────────────────────────────────────────
+MARKET DATA:
+─────────────────────────────────────────────────────────────────────────────────
+
+  Share Price (₹):             501
+  Market Cap (₹ Cr):          18,166  (Price ₹501 × 36.26 Cr shares)
+  Shares Outstanding (Cr):    36.26
+    (Cross-check: Equity Capital ₹181 Cr / Face Value ₹5 = 36.2 Cr ✅)
+  Stock P/E:                   34.8
+  Book Value (₹/share):        164
+  Face Value (₹):              5.00
+  ROCE (%):                    6.85%
+  ROE (%):                     7.13%
+
+─────────────────────────────────────────────────────────────────────────────────
+INCOME STATEMENT (Latest FY: Mar 2026, Consolidated):
+─────────────────────────────────────────────────────────────────────────────────
+
+  Revenue (Sales):            ₹8,286 Cr
+  Total Expenses:             ₹7,119 Cr
+  Operating Profit (EBITDA):  ₹1,167 Cr (Pre-D&A; verify: PBT 365 + Int 340 + Dep 474 - OI 12 = 1,167)
+  OPM / EBITDA Margin (%):    14.08%
+  Other Income:               ₹12 Cr
+  Interest Expense:           ₹340 Cr
+  Depreciation:               ₹474 Cr
+  EBIT (Operating Income):    ₹693 Cr (= EBITDA 1,167 − Depreciation 474)
+  Profit Before Tax:          ₹365 Cr
+  Tax (%):                    -15%
+  Net Profit (PAT):           ₹419 Cr
+  EPS (₹):                    11.56
+
+─────────────────────────────────────────────────────────────────────────────────
+BALANCE SHEET (Latest FY: Mar 2026, Consolidated):
+─────────────────────────────────────────────────────────────────────────────────
+
+  Shareholders' Equity:       ₹5,955 Cr (Equity Capital ₹181 + Reserves ₹5,774)
+  Total Borrowings (Debt):    ₹4,966 Cr
+  Cash & Equivalents:         ₹199.39 Cr (FY25 Audited AR Cash & Equivalents, p. 190)
+    (Note: Integrated_Annual_Report_2024_25_c113ed5dab.pdf, p. 190 also reports Bank Balances ₹95.58 Cr)
+  Total Assets:               ₹13,299 Cr
+  Fixed Assets (Net Block):   ₹6,556 Cr
+  CWIP:                       ₹2,030 Cr
+
+  NOTE: Cash & Cash Equivalents sourced directly from Aarti Industries FY25
+  Consolidated Balance Sheet (p. 190: ₹199.39 Cr), eliminating earlier ₹0 / 5% proxy distortion.
+
+─────────────────────────────────────────────────────────────────────────────────
+VALUATION MULTIPLES (Computed — Matches Live Comps Tab):
+─────────────────────────────────────────────────────────────────────────────────
+
+  Enterprise Value (EV):
+    EV = Market Cap + Total Debt − Cash
+    EV = 18,166 + 4,966 − 199.39 = ₹22,933 Cr
+
+  EV / Revenue:               22,933 / 8,286 = 2.77x
+  EV / EBITDA:                22,933 / 1,167 = 19.65x
+  P/E:                        18,166 / 419 = 43.36x
+    (Cross-check vs Screener P/E of 34.8 — difference because Screener
+     may use TTM or adjusted earnings; 43.36x is based on FY26 PAT)
+
+─────────────────────────────────────────────────────────────────────────────────
+VERIFICATION CHECKS:
+─────────────────────────────────────────────────────────────────────────────────
+
+  1. EV > Market Cap (net debt company): 22,933 > 18,166 ✅
+  2. EV/EBITDA range (10x–40x for Indian specialty chem): 19.65x ✅
+  3. P/E range (15x–60x): 43.36x ✅
+  4. CONSOLIDATED confirmed: Page shows "Consolidated Figures in Rs. Crores" ✅
+
+================================================================================

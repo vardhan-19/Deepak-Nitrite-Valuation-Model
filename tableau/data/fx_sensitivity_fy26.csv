@@ -1,0 +1,5 @@
+fx_scenario,inr_usd,adj_revenue_cr,adj_rm_cost_cr,adj_ebitda_cr,ebitda_margin_pct,margin_impact_bps
+Strong INR (+5% Apprec.),78.85,7822.33,5455.76,1033.67,13.21,70.0
+Base Case (Spot),83.0,7887.0,5567.1,987.0,12.51,0.0
+Weak INR (-5% Deprec.),87.15,7951.67,5678.44,940.33,11.83,-68.9
+Severe INR Shock (-10% Deprec.),91.3,8016.35,5789.78,893.66,11.15,-136.6

@@ -1,0 +1,196 @@
+================================================================================
+  DEEPAK NITRITE — OPERATIONAL DATA BY SEGMENT
+  Source: Annual Reports (FY23, FY24, FY25) — Consolidated
+  Date Accessed: 2026-08-10
+================================================================================
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.1 — BUSINESS SEGMENTS
+  The Group reports under 2 (two) segments as per Ind AS 108:
+    1. Advanced Intermediates (AI)
+       (Sodium Nitrite, Sodium Nitrate, Nitric Acid, Xylidines, Oximes,
+        Fuel Additives, Specialty Intermediates, Agrochemical Intermediates)
+    2. Phenolics
+       (Phenol, Acetone, Isopropyl Alcohol / IPA, via subsidiary DPL)
+  — Source: BSE-AR-FY-2024-25.pdf, Note 42, Page 413 (Consolidated)
+
+  NOTE: Earlier disclosures used a 3-segment breakdown (Basic Chemicals,
+  Fine & Specialty, Phenolics). Current Ind AS 108 reporting consolidates
+  these into 2 segments. Mapping:
+    - "Basic Chemicals" + "Fine & Specialty" → "Advanced Intermediates"
+    - "Phenolics" → "Phenolics"
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.2/G.3/G.4 — INSTALLED CAPACITY
+
+  ADVANCED INTERMEDIATES SEGMENT:
+    Installed Capacity: NOT SEPARATELY DISCLOSED
+    — Source checked: BSE-AR-FY-2024-25.pdf (all pages),
+      DNL-AR-2023-24.pdf, Deepak-Nitrite-Limited-IR-2022-23.pdf
+    — The company does not disclose aggregate capacity for AI segment.
+
+  PHENOLICS SEGMENT (DPL):
+    Phenol:   345 KTPA (current)
+    Acetone:  210 KTPA (current)
+    IPA:       65 KTPA (current)
+    — Source: BSE-AR-FY-2024-25.pdf, Page 34-35 (Performance Scorecard)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.5 — UTILIZATION RATES
+
+  ADVANCED INTERMEDIATES:
+    Utilization Rate: NOT DIRECTLY DISCLOSED
+    — Qualitative note: "high capacity utilization", "volume surged by 16%"
+    — Source: BSE-AR-FY-2024-25.pdf, MD&A section, Page 137-138
+    — Assumed: ~75-80% (industry average for diversified specialty plants)
+    — MARKED AS: ASSUMED — 75-80% based on industry average
+
+  PHENOLICS (FY25):
+    Phenol plant: Average utilization rate OVER 165%
+    Cumene:       Average utilization rate of 172%
+    IPA:          Average utilization rate of 134%
+    — Source: BSE-AR-FY-2024-25.pdf, MD&A, Page 139
+    — These rates >100% are due to debottlenecking beyond original nameplate.
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.6 — SEGMENT REVENUE (₹ Crores)
+
+                              FY23        FY24        FY25
+  Advanced Intermediates    3,033.55    2,723.88    2,527.31
+  Phenolics                 4,970.49    5,003.45    5,805.10
+  TOTAL (Gross)             8,004.04    7,727.33    8,332.41
+  Less: Inter-Segment          31.98       45.50       50.48
+  Revenue from Operations   7,972.06    7,681.83    8,281.93
+
+  — Source (FY25/FY24): BSE-AR-FY-2024-25.pdf, Note 42, Page 413
+  — Source (FY24/FY23): DNL-AR-2023-24.pdf, Note 42, Page 388
+
+  Verification: Revenue from Operations matches P&L ✅
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.6 (cont.) — SEGMENT RESULTS / EBIT (₹ Crores)
+
+                              FY23        FY24        FY25
+  Advanced Intermediates      555.06      445.85      175.70
+  Phenolics                   594.46      643.92      782.96
+  TOTAL Segment EBIT        1,149.52    1,089.77      958.66
+
+  — Source: Same as Segment Revenue above
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.6 (cont.) — SEGMENT DEPRECIATION (₹ Crores)
+
+                              FY23        FY24        FY25
+  Advanced Intermediates       76.15       88.06      111.22
+  Phenolics                    89.99       77.60       83.21
+  Unallocable                   0.16        0.00        0.94
+  TOTAL                       166.30      165.66      195.37
+
+  — Source: Same as Segment Revenue above
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.6 (cont.) — SEGMENT CAPEX (₹ Crores)
+
+                              FY23        FY24        FY25
+  Advanced Intermediates      133.79      384.74      183.16
+  Phenolics                     7.73       50.27       59.96
+  Unallocable                   3.47       36.81       92.32
+  TOTAL                       144.99      471.82      335.45
+
+  — Source: Same as Segment Revenue above
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.7 — NET REALIZATION PER TONNE
+
+  NOT COMPUTED — Volume data (in tonnes) not separately disclosed for
+  Advanced Intermediates. Phenolics utilization rates >100% make it
+  difficult to derive precise volume without production/sales quantity data
+  which is not disclosed in the Annual Reports.
+  — Source checked: All three Annual Reports
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.8 — CAPACITY EXPANSION PLANS
+
+  EXPANSION #1: Polycarbonate Resins Facility (Greenfield)
+    Segment:    Phenolics / DCTL (subsidiary)
+    Capacity:   1,65,000 MTPA
+    Location:   Dahej, Gujarat
+    Timeline:   Commissioning by FY 2027-28; commercial FY 2028-29
+    Capex:      Part of ₹8,500 Cr total DCTL plan
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 140
+
+  EXPANSION #2: Phenol II / Cumene-Phenol-Acetone (New Capacity)
+    Segment:    Phenolics / DCTL
+    Capacity:   Will "double Phenol capacity" (i.e., ~345 KTPA additional)
+    Location:   Dahej, Gujarat
+    Timeline:   Approved April 2025; timeline TBD
+    Capex:      Part of ₹8,500 Cr total DCTL plan
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 140
+
+  EXPANSION #3: MIBK/MIBC & Acetophenone Plants
+    Segment:    Phenolics / DCTL
+    Current:    0 MTPA → New capacity (not disclosed)
+    Timeline:   Expected live FY 2025-26
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 141
+
+  EXPANSION #4: Nitric Acid, Nitration & Hydrogenation Plants
+    Segment:    Advanced Intermediates / DCTL
+    Location:   Nandesari (Nitric Acid), Dahej (Nitration, Hydrogenation)
+    Timeline:   Commissioning expected FY 2025-26
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 140
+
+  EXPANSION #5: Fluorination Plant (BTF)
+    Segment:    Advanced Intermediates / DCTL
+    Status:     Operational since March 2024
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 139
+
+  EXPANSION #6: Specialty Fluoro Chemicals
+    Segment:    Advanced Intermediates / DCTL
+    Status:     Investment announced; timeline TBD
+    Source:     BSE-AR-FY-2024-25.pdf, MD&A, Page 141
+
+  TOTAL CAPEX PLAN: ₹8,500 Crores (DCTL alone)
+  TOTAL GROUP STRATEGIC CAPEX: >₹10,000 Crores through FY 2027-28
+  — Source: BSE-AR-FY-2024-25.pdf, MD&A, Pages 140-141
+
+  Feedstock Security:
+    15-year agreement with Petronet LNG for:
+      - 250 KTPA Propylene
+      - 11 KTPA Hydrogen
+    via pipeline to Dahej
+    — Source: BSE-AR-FY-2024-25.pdf, MD&A, Page 141
+
+  ESG Capex:
+    - Solar power initiative (20% replacement at Nandesari)
+    - ₹12.18 Cr energy conservation capex approved for FY25
+    - ~₹100 Cr R&D Center in Vadodara
+    — Source: BSE-AR-FY-2024-25.pdf, Page 258 (Annexure-H)
+
+═══════════════════════════════════════════════════════════════════════════════
+
+G.6 (Geographical) — REVENUE SPLIT (₹ Crores)
+
+                              FY23        FY24        FY25
+  In India                  6,410.31    6,134.39    6,922.70
+  Outside India             1,561.75    1,547.44    1,359.23
+  Total                     7,972.06    7,681.83    8,281.93
+
+  Export as % of Revenue:
+    FY23: 19.6%
+    FY24: 20.1%
+    FY25: 16.4%
+
+  Standalone (DNL only) Export Revenue ≈ 45% of standalone revenue (FY25)
+  DPL (Phenolics) Export Revenue ≈ 4% of DPL revenue (FY25)
+  — Source: BSE-AR-FY-2024-25.pdf, MD&A, Page 141-142
+
+================================================================================

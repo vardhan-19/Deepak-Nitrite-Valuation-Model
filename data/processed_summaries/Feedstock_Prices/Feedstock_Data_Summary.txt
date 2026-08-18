@@ -1,0 +1,138 @@
+================================================================================
+  FEEDSTOCK DATA SUMMARY
+  Project: Deepak Nitrite Chemicals Valuation
+  Date Compiled: 2026-08-10
+================================================================================
+
+─────────────────────────────────────────────────────────────────────────────────
+H.1 — BRENT CRUDE OIL ANNUAL AVERAGE PRICES (Indian FY: Apr–Mar)
+─────────────────────────────────────────────────────────────────────────────────
+
+  NOTE: Indian Fiscal Years run April–March. Averages computed from
+  EIA monthly spot price data.
+
+  Monthly data used (EIA, USD/barrel):
+    FY21 (Apr 2020–Mar 2021):
+      Apr:18.38 May:29.38 Jun:40.27 Jul:43.24 Aug:44.74 Sep:40.91
+      Oct:40.19 Nov:42.69 Dec:49.99 Jan:54.77 Feb:62.28 Mar:65.41
+      Average: $44.35/barrel
+
+    FY22 (Apr 2021–Mar 2022):
+      Apr:64.81 May:68.53 Jun:73.16 Jul:75.17 Aug:70.75 Sep:74.49
+      Oct:83.54 Nov:81.05 Dec:74.17 Jan:86.51 Feb:97.13 Mar:117.25
+      Average: $80.55/barrel
+
+    FY23 (Apr 2022–Mar 2023):
+      Apr:104.58 May:113.34 Jun:122.71 Jul:111.93 Aug:100.45 Sep:89.76
+      Oct:93.33 Nov:91.42 Dec:80.92 Jan:82.50 Feb:82.59 Mar:78.43
+      Average: $96.00/barrel
+
+    FY24 (Apr 2023–Mar 2024):
+      Apr:84.64 May:75.47 Jun:74.84 Jul:80.11 Aug:86.15 Sep:93.72
+      Oct:90.60 Nov:82.94 Dec:77.63 Jan:80.12 Feb:83.48 Mar:85.41
+      Average: $82.93/barrel
+
+    FY25 (Apr 2024–Mar 2025):
+      Apr:89.94 May:81.75 Jun:82.25 Jul:85.15 Aug:80.36 Sep:74.02
+      Oct:75.63 Nov:74.35 Dec:73.86 Jan:79.27 Feb:75.44 Mar:72.73
+      Average: $78.73/barrel
+
+  SUMMARY TABLE:
+  ─────────────────────────────────────────────
+  FY        Brent Crude Average ($/barrel)
+  ─────────────────────────────────────────────
+  FY21      $44.35
+  FY22      $80.55
+  FY23      $96.00
+  FY24      $82.93
+  FY25      $78.73
+  ─────────────────────────────────────────────
+  Source: U.S. Energy Information Administration (EIA), Europe Brent Spot
+  URL: https://www.eia.gov/dnav/pet/pet_pri_spt_s1_m.htm
+  Date Accessed: 2026-08-10
+  Note: FY-aligned averages computed from monthly spot data.
+
+─────────────────────────────────────────────────────────────────────────────────
+H.2 — BENZENE PRICES (FY21–FY25)
+─────────────────────────────────────────────────────────────────────────────────
+
+  Benzene ($/MT, annual avg):
+    NOT AVAILABLE — behind ICIS/Platts paywall.
+    Using Brent Crude as directional proxy (benzene is a petrochemical
+    derivative and broadly tracks crude pricing trends).
+
+  Source checked: ICIS (paywalled), ChemAnalyst (limited free data)
+  Status: Proxied by Brent Crude.
+
+─────────────────────────────────────────────────────────────────────────────────
+H.3 — PROPYLENE PRICES (FY21–FY25)
+─────────────────────────────────────────────────────────────────────────────────
+
+  Propylene ($/MT, annual avg):
+    NOT AVAILABLE — behind ICIS/Platts paywall.
+    Using Brent Crude as directional proxy (propylene derived from
+    naphtha/LPG cracking, broadly tracks crude trends).
+
+  Source checked: ICIS (paywalled), ChemAnalyst (limited free data)
+  Status: Proxied by Brent Crude.
+
+  NOTE: Deepak has signed a 15-year supply agreement with Petronet LNG
+  for 250 KTPA of Propylene at presumably linked/formula-based pricing.
+  — Source: BSE-AR-FY-2024-25.pdf, MD&A
+
+─────────────────────────────────────────────────────────────────────────────────
+H.4 — IMPORT / EXPORT SPLIT FOR CURRENCY SENSITIVITY
+─────────────────────────────────────────────────────────────────────────────────
+
+  FROM CONSOLIDATED SEGMENT NOTE (Note 42, Secondary Segment Information):
+
+                              FY23        FY24        FY25
+  Revenue — In India        6,410.31    6,134.39    6,922.70
+  Revenue — Outside India   1,561.75    1,547.44    1,359.23
+  Total Revenue             7,972.06    7,681.83    8,281.93
+
+  Export Revenue as % of Total Revenue:
+    FY23: 19.6%
+    FY24: 20.1%
+    FY25: 16.4%
+
+  Standalone (DNL only): ~45% of standalone revenue was from exports in FY25.
+  Phenolics (DPL): ~4% of DPL revenue was from exports in FY25.
+
+  — Source: BSE-AR-FY-2024-25.pdf, Note 42 (Page 414) and MD&A (Page 141-142)
+
+  Imported Raw Materials as % of Total Raw Material Cost:
+    NOT SEPARATELY DISCLOSED in the provided Annual Reports (Consolidated).
+    — Source checked: BSE-AR-FY-2024-25.pdf, Notes to Consolidated FS
+    — The standalone Annexure-H mentions technology/foreign exchange
+      but does not separately break down imported RM as % of total RM cost
+      at the consolidated level.
+
+─────────────────────────────────────────────────────────────────────────────────
+H.5 — FEEDSTOCK vs. MARGIN CORRELATION TABLE
+─────────────────────────────────────────────────────────────────────────────────
+
+  FEEDSTOCK vs. MARGIN CORRELATION (Standardized Pre-D&A EBITDA Margin)
+  ─────────────────────────────────────────────────────────────────────────────
+  Year   Brent ($/bbl)   DN EBITDA Margin (%)   Observation
+  ─────────────────────────────────────────────────────────────────────────────
+  FY21   $44.35          28.72%                 Low crude → expanded margin ✅
+  FY22   $80.55          23.63%                 Rising crude → compressing margin
+  FY23   $96.00          16.21%                 Peak crude → sharply lower margin
+  FY24   $82.93          14.67%                 Crude easing → margin still falling
+  FY25   $78.73          13.22%                 Further easing → China spread drag
+  ─────────────────────────────────────────────────────────────────────────────
+
+  OBSERVATION:
+  - Strong negative correlation in FY21-FY23: crude rose from $44 to $96,
+    margins fell from 28.7% to 16.2%.
+  - FY24-FY25: Crude eased back to $79-83 but margins continued to decline
+    to 13.2%-14.7% (and 12.5% in FY26), showing that global oversupply from China,
+    compressed phenol spreads, and competitive dumping became dominant
+    drivers beyond crude alone.
+  - Conclusion: Crude prices explain part of margin variability (especially
+    the FY21 anomaly), but competitive/demand factors are equally important
+    in FY24-FY25. A simple "crude up → margin down" relationship is NOT
+    sufficient as the sole driver.
+
+================================================================================

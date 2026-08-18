@@ -1,0 +1,7 @@
+fiscal_year,revenue_cr,yoy_revenue_growth_pct,ebitda_margin_pct,yoy_margin_change_bps,brent_crude_usd_bbl,phenol_utilization_pct,macro_driver_note
+FY21,4360.0,,28.72,,44.35,115.0,Low COVID crude ($44/bbl) + tight spreads drove 28.7% peak EBITDA margin
+FY22,6802.0,56.0,23.63,-509.0,80.55,130.0,Post-COVID demand boom + rising crude ($81/bbl); debottlenecking lifted Asset Turnover to 1.54x
+FY23,7972.0,17.2,16.21,-742.0,96.0,155.0,Ukraine energy shock ($96/bbl peak) compressed EBITDA margin -742 bps to 16.2%
+FY24,7682.0,-3.6,14.67,-154.0,82.93,160.0,"Crude cooled to $83/bbl, yet Chinese oversupply kept squeezing chemical spreads (14.7%)"
+FY25,8282.0,7.8,13.22,-145.0,78.73,165.0,Phenol >165% (Cumene 172%); 15-yr Petronet LNG 250 KTPA Propylene deal; China spread drag (13.2%)
+FY26,7887.0,-4.8,12.51,-71.0,,165.0,"Trough margins (12.5%) despite softer crude; CWIP reaches ₹1,828 Cr ahead of PC/Phenol II"

@@ -1,0 +1,103 @@
+================================================================================
+  DEEPAK NITRITE — BALANCE SHEET SUMMARY (₹ Crores)
+  Data Type: CONSOLIDATED — Annual Balance Sheet
+  Source: Screener.in/company/DEEPAKNTR/consolidated/ and Annual Reports (FY23-FY25)
+  Date Accessed: 2026-08-03 (Screener), 2026-08-10 (Annual Reports)
+================================================================================
+
+NOTE: Screener.in shows aggregated line items on the main page.
+      Sub-items were extracted from the Consolidated Balance Sheet 
+      tables of the provided Annual Reports for FY22 through FY25. 
+      FY21 is marked NOT FOUND as the FY22 Annual Report was not provided.
+
+─────────────────────────────────────────────────────────────────────────────────
+                             FY21      FY22      FY23      FY24      FY25      FY26
+                            (Mar21)   (Mar22)   (Mar23)   (Mar24)   (Mar25)   (Mar26)
+─────────────────────────────────────────────────────────────────────────────────
+EQUITY SIDE:
+
+Equity Capital                  27        27        27        27        27        27
+  — Source: Screener.in, BS section, "Equity Capital" row
+
+Reserves                     2,319     3,311     4,063     4,769     5,361     5,810
+  — Source: Screener.in, BS section, "Reserves" row
+
+Shareholders' Equity         2,346     3,338     4,090     4,796     5,388     5,837
+  (= Equity Capital + Reserves)
+
+─────────────────────────────────────────────────────────────────────────────────
+DEBT / BORROWINGS:
+
+Total Borrowings (Screener)    590       315        73       286     1,267     1,638
+  — Source: Screener.in, BS section, "Borrowings" row (Includes Lease Liabilities)
+
+Long-term Borrowings     NOT FOUND    187.49     43.02    216.95  1,025.71 NOT FOUND
+Short-term Borrowings    NOT FOUND    113.19     11.46      0.00    144.82 NOT FOUND
+Lease Liabilities (NC+C) NOT FOUND     14.35     18.38     69.13     96.48 NOT FOUND
+Total Debt incl. Leases    590.00     315.03     72.86    286.08  1,267.01  1,638.00
+  — Audit Note: Screener "Borrowings" equals Borrowings + Ind AS 116 Lease Liabilities
+    (e.g., FY25 AR: 1,025.71 + 144.82 + 88.60 + 7.88 = ₹1,267.01 Cr vs Screener 1,267).
+  — Source (FY22-FY23): Deepak-Nitrite-Limited-IR-2022-23.pdf, Page 320
+  — Source (FY24): DNL-AR-2023-24.pdf, Page 338
+  — Source (FY25): BSE-AR-FY-2024-25.pdf, Page 363
+  — Source (FY21/FY26): Screener.in headline Totals (AR sub-schedule not issued for FY26).
+
+─────────────────────────────────────────────────────────────────────────────────
+OTHER LIABILITIES:
+
+Trade Payables           NOT FOUND    511.71    661.76    537.66    521.77 NOT FOUND
+  — Source (FY22-FY23): Deepak-Nitrite-Limited-IR-2022-23.pdf, Page 320
+  — Source (FY24): DNL-AR-2023-24.pdf, Page 338
+  — Source (FY25): BSE-AR-FY-2024-25.pdf, Page 363
+
+Other Liabilities              630       779       967     1,012     1,053     1,180
+  — Source: Screener.in, BS section, "Other Liabilities" row
+
+─────────────────────────────────────────────────────────────────────────────────
+TOTAL LIABILITIES (= Total Assets):
+
+Total Liabilities / Assets   3,567     4,432     5,129     6,095     7,708     8,654
+  — Source: Screener.in, BS section, "Total Liabilities" / "Total Assets" rows
+
+─────────────────────────────────────────────────────────────────────────────────
+ASSET SIDE:
+
+Fixed Assets (Net Block)     1,864     1,963     1,942     2,293     2,457     3,270
+  — Source: Screener.in, BS section, "Fixed Assets" row
+
+Gross Fixed Assets       NOT FOUND NOT FOUND NOT FOUND NOT FOUND NOT FOUND NOT FOUND
+  — NOTE: NOT FOUND on face of Consolidated Balance Sheet in the provided Annual Reports.
+
+CWIP                           220       122       301       774     1,649     1,828
+  — Source: Screener.in, BS section, "CWIP" row
+
+Investments                    189       439       379       122       511       213
+  — Source: Screener.in, BS section, "Investments" row
+
+Cash & Cash Equivalents  NOT FOUND     22.85     37.64    237.97    179.41 NOT FOUND
+Inventory                NOT FOUND    584.55    893.07    759.91    926.40 NOT FOUND
+Trade Receivables        NOT FOUND  1,129.06  1,309.52  1,298.35  1,273.81 NOT FOUND
+  — Source (FY22-FY23): Deepak-Nitrite-Limited-IR-2022-23.pdf, Page 320
+  — Source (FY24): DNL-AR-2023-24.pdf, Page 338
+  — Source (FY25): BSE-AR-FY-2024-25.pdf, Page 363
+
+Other Assets                 1,293     1,908     2,508     2,907     3,091     3,343
+  — Source: Screener.in, BS section, "Other Assets" row
+  — NOTE: Screener's "Other Assets" includes Inventory, Trade Receivables, Cash & Equivalents.
+
+─────────────────────────────────────────────────────────────────────────────────
+VERIFICATION CHECKS:
+
+1. Total Assets = Total Liabilities check:
+   - FY21: 3,567 = 3,567 ✅
+   - FY22: 4,432 = 4,432 ✅
+   - FY23: 5,129 = 5,129 ✅
+   - FY24: 6,095 = 6,095 ✅
+   - FY25: 7,708 = 7,708 ✅
+   - FY26: 8,654 = 8,654 ✅
+
+2. CONSOLIDATED confirmed:
+   - Page header: "Consolidated Figures in Rs. Crores" (Screener)
+   - Table title: "Consolidated Balance Sheet" (Annual Reports)
+
+================================================================================

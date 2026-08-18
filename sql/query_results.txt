@@ -1,0 +1,48 @@
+================================================================================
+  DEEPAK NITRITE LIMITED — SQL ANALYSIS RESULTS SNAPSHOT
+  Database: sql/deepak_financial_analysis.db (4 Clean Tables, 5 Business Queries)
+================================================================================
+
+--- 01_dupont_roe_roce_trend.sql ---
+fiscal_year  revenue_cr  net_margin_pct  asset_turnover_x  equity_multiplier_x  dupont_roe_pct  roce_pct  cwip_cr  cwip_share_of_plant_pct
+       FY21      4360.0           17.80              1.22                 1.52           33.08     37.43    220.0                     10.6
+       FY22      6802.0           15.69              1.54                 1.33           31.96     39.11    122.0                      5.9
+       FY23      7972.0           10.69              1.55                 1.25           20.83     27.05    301.0                     13.4
+       FY24      7682.0           10.56              1.26                 1.27           16.91     18.91    774.0                     25.2
+       FY25      8282.0            8.42              1.07                 1.43           12.93     13.52   1649.0                     40.2
+       FY26      7887.0            6.99              0.91                 1.48            9.44     10.19   1828.0                     35.9
+
+--- 02_yoy_margin_vs_brent.sql ---
+fiscal_year  revenue_cr  yoy_revenue_growth_pct  ebitda_margin_pct  yoy_margin_change_bps  brent_crude_usd_bbl  phenol_utilization_pct                                                                                 macro_driver_note
+       FY21      4360.0                     NaN              28.72                    NaN                44.35                   115.0                          Low COVID crude ($44/bbl) + tight spreads drove 28.7% peak EBITDA margin
+       FY22      6802.0                    56.0              23.63                 -509.0                80.55                   130.0   Post-COVID demand boom + rising crude ($81/bbl); debottlenecking lifted Asset Turnover to 1.54x
+       FY23      7972.0                    17.2              16.21                 -742.0                96.00                   155.0                    Ukraine energy shock ($96/bbl peak) compressed EBITDA margin -742 bps to 16.2%
+       FY24      7682.0                    -3.6              14.67                 -154.0                82.93                   160.0           Crude cooled to $83/bbl, yet Chinese oversupply kept squeezing chemical spreads (14.7%)
+       FY25      8282.0                     7.8              13.22                 -145.0                78.73                   165.0 Phenol >165% (Cumene 172%); 15-yr Petronet LNG 250 KTPA Propylene deal; China spread drag (13.2%)
+       FY26      7887.0                    -4.8              12.51                  -71.0                  NaN                   165.0         Trough margins (12.5%) despite softer crude; CWIP reaches ₹1,828 Cr ahead of PC/Phenol II
+
+--- 03_working_capital_ccc.sql ---
+fiscal_year  dso_days  dio_days  dpo_days  cash_conversion_cycle_days  yoy_ccc_change_days
+       FY21      61.7      75.6      73.3                        64.0                  NaN
+       FY22      60.6      41.1      35.9                        65.7                  1.7
+       FY23      60.0      48.8      36.2                        72.6                  6.9
+       FY24      61.7      42.3      29.9                        74.1                  1.5
+       FY25      56.1      47.0      26.5                        76.7                  2.6
+       FY26      59.0      49.0      27.6                        80.4                  3.7
+
+--- 04_segment_profitability_capex.sql ---
+fiscal_year                segment  segment_revenue_cr  revenue_share_pct  segment_ebit_cr  ebit_margin_pct  approx_ebitda_margin_pct  segment_capex_cr  capex_intensity_pct  export_share_pct
+       FY23 Advanced Intermediates              3033.6               37.9            555.1            18.30                     20.81             133.8                 4.41              45.0
+       FY23              Phenolics              4970.5               62.1            594.5            11.96                     13.77               7.7                 0.16               4.0
+       FY24 Advanced Intermediates              2723.9               35.2            445.9            16.37                     19.60             384.7                14.12              45.0
+       FY24              Phenolics              5003.4               64.8            643.9            12.87                     14.42              50.3                 1.00               4.0
+       FY25 Advanced Intermediates              2527.3               30.3            175.7             6.95                     11.35             183.2                 7.25              45.0
+       FY25              Phenolics              5805.1               69.7            783.0            13.49                     14.92              60.0                 1.03               4.0
+
+--- 05_peer_ratio_stress_screening.sql ---
+                     profile period_label  ebitda_margin_pct  roce_pct  net_debt_to_ebitda interest_coverage  ev_to_ebitda  leverage_safety_rank credit_risk_tier
+             Vinati Organics  FY26 Actual              29.37     17.18                0.00         Debt-Free         20.96                     1          HEALTHY
+              Deepak Nitrite  FY26 Actual              12.51     10.19                1.48            15.55x         24.45                     2          HEALTHY
+  Deepak Nitrite (Base Peak)        FY29E              15.50      7.16                3.59             2.37x           NaN                     3            WATCH
+            Aarti Industries  FY26 Actual              14.08      6.35                4.08             2.04x         19.65                     4        HIGH RISK
+Deepak Nitrite (Bear Stress)        FY30E              11.50      2.43                7.50             0.52x           NaN                     5        HIGH RISK

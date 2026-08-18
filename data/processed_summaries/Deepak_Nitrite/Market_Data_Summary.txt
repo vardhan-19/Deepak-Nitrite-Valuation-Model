@@ -1,0 +1,83 @@
+================================================================================
+  DEEPAK NITRITE — MARKET DATA SNAPSHOT
+  Source: Screener.in/company/DEEPAKNTR/consolidated/ — Top Ratios section
+  Date Accessed: 2026-08-03 (data as of 31 Jul 2026 close)
+================================================================================
+
+─────────────────────────────────────────────────────────────────────────────────
+MARKET DATA:
+
+Share Price (₹):             1,662
+  — Source: Screener.in, top of page, "Current Price"
+  — As of: 31 Jul 2026 close price
+
+Market Cap (₹ Cr):          22,671
+  — Source: Screener.in, top ratios, "Market Cap"
+
+Shares Outstanding (Cr):     13.64
+  — COMPUTED: Market Cap / Share Price = 22,671 / 1,662 = 13.64 Cr
+  — Cross-check: Face Value = ₹2.00 (from Screener.in)
+  — Cross-check: Equity Capital = ₹27 Cr (from BS)
+    Shares = Equity Capital / Face Value = 27 / 2 = 13.5 Cr
+    NOTE: Slight difference (13.64 vs 13.5) may be due to ESOPs,
+    rounding, or fractional shares. Both are in the same range.
+
+52-Week High (₹):           1,904
+52-Week Low (₹):            1,280
+  — Source: Screener.in, top ratios, "High / Low"
+
+─────────────────────────────────────────────────────────────────────────────────
+ADDITIONAL RATIOS (from Screener.in top ratios):
+
+Stock P/E:                   41.1
+  — Source: Screener.in, top ratios, "Stock P/E"
+
+Book Value (₹ per share):   428
+  — Source: Screener.in, top ratios, "Book Value"
+
+Dividend Yield (%):          0.45%
+  — Source: Screener.in, top ratios, "Dividend Yield"
+
+ROCE (%):                    11.4%
+  — Source: Screener.in, top ratios, "ROCE"
+
+ROE (%):                     9.82%
+  — Source: Screener.in, top ratios, "ROE"
+
+Face Value (₹):              2.00
+  — Source: Screener.in, top ratios, "Face Value"
+
+─────────────────────────────────────────────────────────────────────────────────
+BETA:
+
+Beta:                        0.94
+  — Source: Preliminary Market Search (e.g. Yahoo Finance/Moneycontrol)
+  — Expected range: 0.5–2.0 for a mid-cap chemical company.
+
+─────────────────────────────────────────────────────────────────────────────────
+VERIFICATION CHECKS:
+
+1. Market Cap = Price × Shares Outstanding:
+   - 1,662 × 13.64 = 22,670 ≈ 22,671 (rounding) ✅
+
+2. Market Cap range (expected ₹20,000–₹50,000 Cr for DN):
+   - 22,671 — within range ✅
+
+3. P/E cross-check:
+   - P/E = Market Cap / PAT (FY26) = 22,671 / 551 = 41.1 ✅
+     (matches Screener.in's reported P/E exactly)
+
+4. Book Value cross-check:
+   - BV = Shareholders' Equity / Shares = 5,837 / 13.64 = 428 ✅
+     (matches Screener.in's reported BV exactly, using FY26 equity)
+
+5. Beta:
+   - 0.94 ✅
+
+─────────────────────────────────────────────────────────────────────────────────
+
+All data accessed from: https://www.screener.in/company/DEEPAKNTR/consolidated/
+Date Accessed: 2026-08-03
+Price date: 31 Jul 2026 (close)
+
+================================================================================

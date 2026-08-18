@@ -1,0 +1,93 @@
+================================================================================
+  DEEPAK NITRITE — CASH FLOW SUMMARY (₹ Crores)
+  Data Type: CONSOLIDATED — Annual Cash Flow Statement
+  Source: Screener.in/company/DEEPAKNTR/consolidated/ — Cash Flow section
+  Date Accessed: 2026-08-03
+================================================================================
+
+─────────────────────────────────────────────────────────────────────────────────
+                        FY21      FY22      FY23      FY24      FY25      FY26
+                       (Mar21)   (Mar22)   (Mar23)   (Mar24)   (Mar25)   (Mar26)
+─────────────────────────────────────────────────────────────────────────────────
+EXTRACTED FROM SCREENER.IN:
+
+CFO                      1,002       824       650       874       625       539
+  — Source: Screener.in, CF section, "Cash from Operating Activity" row
+
+CFI                       -396      -424      -276      -717    -1,489      -669
+  — Source: Screener.in, CF section, "Cash from Investing Activity" row
+
+CFF                       -599      -386      -359        44       806       193
+  — Source: Screener.in, CF section, "Cash from Financing Activity" row
+
+Net Cash Flow                7        14        15       200       -59        64
+  — Source: Screener.in, CF section, "Net Cash Flow" row
+
+Free Cash Flow (FCF)       788       638       290       110      -494      -658
+  — Source: Screener.in, CF section, "Free Cash Flow" row
+
+CFO/Operating Profit       99%       73%       70%      101%       77%       74%
+  — Source: Screener.in, CF section, "CFO/OP" row
+
+─────────────────────────────────────────────────────────────────────────────────
+COMPUTED / DERIVED FIGURES:
+
+Capex (positive)           214       186       360       764     1,119     1,197
+  (= CFO − Free Cash Flow)
+  — NOTE: Screener.in does not show Capex as a separate line.
+  — Back-calculated from: Capex = CFO − FCF
+  — This is consistent with FCF = CFO − Capex
+
+Capex Verification:
+  FY21: 1,002 − 788 = 214 ✅
+  FY22: 824 − 638 = 186 ✅
+  FY23: 650 − 290 = 360 ✅
+  FY24: 874 − 110 = 764 ✅
+  FY25: 625 − (−494) = 1,119 ✅
+  FY26: 539 − (−658) = 1,197 ✅
+
+─────────────────────────────────────────────────────────────────────────────────
+VERIFICATION CHECKS:
+
+1. CFO positive check (profitable company):
+   - All years positive ✅
+   - Range: ₹539–₹1,002 Cr
+
+2. Capex positive and within range (₹100–₹1,500 Cr):
+   - FY21: 214 ✅
+   - FY22: 186 ✅
+   - FY23: 360 ✅
+   - FY24: 764 ✅
+   - FY25: 1,119 ✅
+   - FY26: 1,197 ✅
+   NOTE: Capex has been sharply increasing from FY23 onwards,
+   consistent with the large CWIP buildup seen in the Balance Sheet
+   (FY24: ₹774 Cr, FY25: ₹1,649 Cr, FY26: ₹1,828 Cr).
+
+3. Capex ≤ |CFI| check:
+   - FY21: 214 ≤ 396 ✅
+   - FY22: 186 ≤ 424 ✅
+   - FY23: 360 > 276 ⚠️ Slight mismatch — likely due to investment
+     proceeds offsetting part of CFI while Capex is higher
+   - FY24: 764 > 717 ⚠️ Same as above — net investments partially offset
+   - FY25: 1,119 ≤ 1,489 ✅
+   - FY26: 1,197 > 669 ⚠️ Significant difference — CFI includes
+     investment proceeds/sales that reduce net investing cash outflow
+
+   NOTE: Capex > |CFI| in some years is expected when the company
+   sells investments or receives investment income within CFI.
+   This is NOT an error — it reflects the structure of CFI which
+   nets Capex against investment proceeds.
+
+4. Net Cash Flow ≈ CFO + CFI + CFF check:
+   - FY21: 1,002 + (−396) + (−599) = 7 ✅
+   - FY22: 824 + (−424) + (−386) = 14 ✅
+   - FY23: 650 + (−276) + (−359) = 15 ✅
+   - FY24: 874 + (−717) + 44 = 201 ≈ 200 (rounding) ✅
+   - FY25: 625 + (−1,489) + 806 = −58 ≈ −59 (rounding) ✅
+   - FY26: 539 + (−669) + 193 = 63 ≈ 64 (rounding) ✅
+
+5. CONSOLIDATED confirmed:
+   - Page header: "Consolidated Figures in Rs. Crores" ✅
+
+================================================================================

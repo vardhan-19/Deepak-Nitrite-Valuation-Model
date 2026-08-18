@@ -1,0 +1,161 @@
+\documentclass[9.5pt,a4paper]{article}
+
+\usepackage[top=0.45in,bottom=0.45in,left=0.52in,right=0.52in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+
+% Clean institutional color palette
+\definecolor{Navy}{HTML}{1B365D}
+\definecolor{Teal}{HTML}{00707A}
+\definecolor{LightBg}{HTML}{F2F6FA}
+\definecolor{BorderGray}{HTML}{CBD5E1}
+\definecolor{AmberDark}{HTML}{9A5300}
+\definecolor{RedDark}{HTML}{B91C1C}
+\definecolor{Muted}{HTML}{475569}
+
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[L]{\footnotesize\color{Muted}Deepak Nitrite Limited (NSE: DEEPAKNTR) --- Financial, Credit \& Chemical Cycle Analysis}
+\fancyfoot[R]{\footnotesize\color{Muted}Page \thepage\ of 2}
+
+\titleformat{\section}
+  {\normalsize\bfseries\color{Navy}}
+  {}{0em}{}[\vspace{2pt}{\color{Navy}\hrule height 0.7pt}\vspace{3pt}]
+\titlespacing*{\section}{0pt}{7pt}{3pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=1.5pt, topsep=2pt, parsep=0pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+
+\begin{document}
+
+% ==================== HEADER BANNER ====================
+\noindent\colorbox{Navy}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \vspace{4pt}
+    \hspace{4pt}{\large\bfseries\color{white}DEEPAK NITRITE LIMITED (NSE: DEEPAKNTR)}\hfill
+    {\small\color{white}Executive Summary Note \textbar{} FY21--FY31E}\hspace{4pt}\\[2pt]
+    \hspace{4pt}{\footnotesize\color{BorderGray}Financial Modeling, Ratio \& Credit Stress Analysis, and Chemical Engineering Operational Review \textbar{} Author: Harshvardhan Upadhyaya}
+    \vspace{4pt}
+  }%
+}
+
+\vspace{5pt}
+
+% ==================== KPI STRIP ====================
+\noindent
+\begin{tabularx}{\textwidth}{@{}XXXX@{}}
+\toprule
+\textbf{\color{Navy}CMP / Market Cap} & \textbf{\color{Navy}Valuation Bridge} & \textbf{\color{Navy}FY26 Margin / ROCE} & \textbf{\color{Navy}Peak Capex Leverage} \\
+\midrule
+INR 1,662 \textbar{} INR 22,670 Cr & Comps: INR 1,363--1,410 & EBITDA: 12.5\% (vs 28.7\% FY21) & Base: 3.59x (2.37x ICR) \\
+52W: INR 1,280--1,904 & Exit DCF (15x): INR 1,409 & ROCE: 10.2\% \textbar{} ROE: 9.4\% & Bear: 7.50x (0.52x ICR) \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+
+% ==================== SECTION 1 ====================
+\section{1. Core Thesis: Linking Chemical Engineering Operations to Financial Performance}
+Deepak Nitrite sits at a pivotal transition from a high-return \textbf{debottlenecking phase} to a capital-intensive \textbf{greenfield expansion cycle} (INR 7,875 Cr 5-year modeled capex within the INR 8,500 Cr DCTL programme):
+\begin{itemize}
+    \item \textbf{Debottlenecking Boosted Asset Turnover (>165\% Phenol Utilization):} Per the FY25 Annual Report (p.~139), Deepak ran its 345~KTPA Phenol plant above 165\% utilization (Cumene 172\%, IPA 134\%). Squeezing extra output from existing reactors lifted \textbf{Asset Turnover to 1.55x} (Fixed Asset + CWIP Turnover 3.56x) and \textbf{ROCE to 39.1\%} in FY22 without heavy new capital.
+    \item \textbf{Physical Capacity Wall Forces Greenfield Capex Drag:} Once existing lines maxed out, management committed to a 165~KTPA Polycarbonate plant, Phenol~II expansion, and a 15-year Petronet LNG feedstock pipeline (250~KTPA Propylene + 11~KTPA Hydrogen). \textbf{CWIP jumped 8.3x from INR 220 Cr (FY21) to INR 1,828 Cr (FY26)}, reaching 35.9\% of plant assets and temporarily dragging ROCE down to 10.2\% before the new plants generate revenue (FY29E--FY31E).
+    \item \textbf{Crude Oil vs.\ Chemical Spreads (The Post-FY23 Twist):} Between FY21 and FY23, Brent Crude rose from \$44 to \$96/bbl and EBITDA margin fell from 28.7\% to 16.2\%. However, when crude cooled to \$79/bbl by FY25, margins \emph{still} compressed to 13.2\% (and 12.5\% in FY26) due to Chinese oversupply and compressed phenol/intermediate spreads. Moving downstream into Polycarbonate directly addresses this spread vulnerability.
+    \item \textbf{Segment & Export Divergence (AR Note 42):} \textbf{Advanced Intermediates} (~45\% standalone exports, specialty mix) saw EBIT margin drop from 18.3\% (FY23) to 7.0\% (FY25) under Chinese dumping, while \textbf{Phenolics} (~4\% exports, 96\% domestic) expanded EBIT margin from 12.0\% to 13.5\% on scale and debottlenecking efficiency.
+\end{itemize}
+
+\vspace{3pt}
+\noindent
+\begin{minipage}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{../tableau/preview_charts/panel1_macro_margin_cycle.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{../tableau/preview_charts/panel2_segment_cwip_roce.png}
+\end{minipage}
+
+\vspace{2pt}
+
+% ==================== SECTION 2 ====================
+\section{2. Source Data Reconciliation (Annual Reports vs.\ Screener.in)}
+Before building the 3-statement Excel model and SQL database, three material cross-source reconciliations were completed against audited Consolidated Annual Reports:
+\begin{itemize}
+    \item \textbf{Standardized Pre-D\&A EBITDA vs.\ EBIT:} Screener's ``Operating Profit'' is pre-D\&A EBITDA (FY26: INR 987 Cr), requiring subtraction of D\&A (INR 225 Cr) to derive true EBIT (INR 762 Cr; verified via $762 - \text{Int } 49 + \text{OI } 44 = \text{INR 757 Cr PBT}$).
+    \item \textbf{Ind AS 116 Lease Liabilities in Total Debt:} Verified FY25 Consolidated Borrowings of INR 1,267.01 Cr (FY25 AR p.~363) equals LT Debt (1,025.71) + ST Debt (144.82) + Lease Liabilities (96.48), matching Screener's INR 1,267 Cr exactly.
+    \item \textbf{Audited Peer Cash Balances:} Replaced balance-sheet cash proxies with audited FY25 AR Cash \& Equivalents for all three companies --- Deepak INR 179.41 Cr (p.~363), Aarti INR 199.39 Cr (p.~190), and Vinati INR 0.49 Cr (p.~182).
+\end{itemize}
+
+\newpage
+
+% ==================== SECTION 3 ====================
+\section{3. Financial Ratios, Working Capital, FX Exposure \& Three-Peer Benchmarking}
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}lrrrrrrl@{}}
+\toprule
+\textbf{Company / Stress Profile} & \textbf{Period} & \textbf{EBITDA\%} & \textbf{ROCE\%} & \textbf{ND/EBITDA} & \textbf{ICR} & \textbf{EV/EBITDA} & \textbf{Credit Status} \\
+\midrule
+Vinati Organics (Niche Specialty) & FY26 Act. & 29.4\% & 17.2\% & 0.00x & Debt-Free & 21.0x & \textbf{\color{Teal}Healthy} \\
+\textbf{Deepak Nitrite (Current)} & \textbf{FY26 Act.} & \textbf{12.5\%} & \textbf{10.2\%} & \textbf{1.48x} & \textbf{15.55x} & \textbf{24.4x} & \textbf{\color{Teal}Healthy} \\
+Deepak Nitrite (Base Peak) & FY29E & 15.5\% & 7.2\% & 3.59x & 2.37x & --- & \textbf{\color{AmberDark}Watch} \\
+Aarti Industries (High Capex) & FY26 Act. & 14.1\% & 6.4\% & 4.08x & 2.04x & 19.7x & \textbf{\color{RedDark}High Risk} \\
+Deepak Nitrite (Bear Stress) & FY30E & 11.5\% & 2.4\% & 7.50x & 0.52x & --- & \textbf{\color{RedDark}High Risk} \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\begin{itemize}
+    \item \textbf{Peer Credit Lesson:} \textbf{Vinati Organics} demonstrates niche specialty economics (29.4\% EBITDA margin, zero debt, 17.2\% ROCE on closing CE / 19.8\% Screener avg CE). Conversely, \textbf{Aarti Industries} (4.26x Gross Debt/EBITDA, 4.08x Net Debt/EBITDA, 2.04x ICR, 6.4\% ROCE) is a real-time cautionary benchmark for what happens when a heavy capex cycle collides with a margin down-cycle.
+    \item \textbf{Working Capital Drift:} Deepak's Cash Conversion Cycle widened from \textbf{64.0 days (FY21) to 80.4 days (FY26)}, driven primarily by Payable Days tightening from 73.3 to 27.6 days while Receivable Days stayed stable (~59 days).
+    \item \textbf{FX / INR Depreciation Sensitivity:} Because consolidated exports are \textbf{16.4\%} (FY25 AR Note~42) while import-parity raw-material exposure is ~40\%, Deepak is net short USD on operating margins: a \textbf{5\% INR depreciation} (INR 83.0 to 87.15/USD) compresses FY26 EBITDA margin by \textbf{--69 bps} (11.83\%); a \textbf{10\% shock} (INR 91.30/USD) compresses margin by \textbf{--137 bps} (11.15\%).
+    \item \textbf{Capex Liquidity & Credit Stress (Base vs.\ Bear):} Funding INR 7,875 Cr of capex via term loans plus an automated INR 150 Cr cash-floor revolver keeps Base Case leverage manageable (peaking at \textbf{3.59x Net Debt/EBITDA} and \textbf{2.37x ICR} in FY29E before deleveraging to 1.93x in FY31E). However, under Bear Case stress (11.5\% margin + 12-month commissioning delay), revolver draws hit INR 4,321 Cr and leverage breaches 4.0x across FY28E--FY31E (peaking at \textbf{7.50x ND/EBITDA} and \textbf{0.52x ICR}).
+\end{itemize}
+
+\vspace{3pt}
+\noindent
+\begin{minipage}[t]{0.50\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{../tableau/preview_charts/panel4_scenario_credit_stress.png}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.48\textwidth}
+  \centering
+  \includegraphics[width=\linewidth]{../tableau/preview_charts/valuation_football_field.png}
+\end{minipage}
+
+\vspace{3pt}
+
+% ==================== SECTION 4 ====================
+\section{4. Valuation Reconciliation \& Key Risk Takeaway}
+
+\noindent
+\begin{tabularx}{\textwidth}{@{}lrrrl@{}}
+\toprule
+\textbf{Valuation Method} & \textbf{Low (INR)} & \textbf{Base (INR)} & \textbf{High (INR)} & \textbf{Economic Interpretation} \\
+\midrule
+DCF --- Gordon Growth (12.74\% WACC, 4.5\% g) & 156 & 404 & 1,276 & Penalizes negative explicit UFCF (PV --INR 1,933 Cr) during capex \\
+\textbf{DCF --- Exit Multiple (12x / 15x / 18x FY31E)} & \textbf{1,078} & \textbf{1,409} & \textbf{1,741} & \textbf{Captures post-commissioning FY31E EBITDA (INR 2,587 Cr)} \\
+\textbf{Trading Comps --- EV/EBITDA (19.7x--24.4x)} & \textbf{1,315} & \textbf{1,410} & \textbf{1,662} & \textbf{Peer-Only Median (20.3x) implies INR 1,363; All-3 Median 21.0x} \\
+Trading Comps --- P/E (30.9x--43.4x) & 1,247 & 1,662 & 1,751 & Market prices DN at 41.1x looking past near-term capex valley \\
+\bottomrule
+\end{tabularx}
+
+\vspace{4pt}
+\noindent\colorbox{LightBg}{%
+  \parbox{\dimexpr\textwidth-2\fboxsep\relax}{%
+    \textbf{\color{Navy}Bottom Line:} At \textbf{INR 1,662/share} (24.4x FY26 EV/EBITDA vs.\ 20.3x peer median), the market prices in smooth, on-time commissioning of Deepak's Dahej Polycarbonate and Phenol~II complexes. While the normalized \textbf{15x Exit-Multiple DCF (INR 1,409)} and \textbf{EV/EBITDA Comps (INR 1,363--1,410)} show reasonable fundamental support (~15\%--18\% below CMP), the \textbf{Bear Case credit stress (7.50x ND/EBITDA, 0.52x ICR)} highlights that \textbf{commissioning timeliness and phenol/PC spread recovery} are the decisive risk variables to monitor over FY27E--FY30E.
+  }%
+}
+
+\end{document}
